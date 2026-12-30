@@ -403,13 +403,13 @@ footer { background: #000; padding: 30px 50px; border-top: 1px solid #222; margi
     <!-- 导航 -->
     <nav id="navbar">
         <div class="nav-container">
-            <a href="store.html" class="logo-link">
+            <a href="index.html" class="logo-link">
                 <!-- ★ 导航品牌：由服务器接口动态填充 -->
                 <span class="logo-text" id="navBrand">DGoods.store</span>
             </a>
             <div class="nav-right">
                 <ul class="nav-links">
-                    <li><a href="store.html" class="nav-link" data-i18n="navHome">首页</a></li>
+                    <li><a href="index.html" class="nav-link" data-i18n="navHome">首页</a></li>
                 </ul>
 
                 <!-- ★ 语言切换按钮（右上角） -->
@@ -428,7 +428,7 @@ footer { background: #000; padding: 30px 50px; border-top: 1px solid #222; margi
     <!-- 移动导航 -->
     <div class="mobile-nav" id="mobileNav">
         <ul class="mobile-nav-links">
-            <li><a href="store.html" data-i18n="navHome">首页</a></li>
+            <li><a href="index.html" data-i18n="navHome">首页</a></li>
         </ul>
     </div>
 
@@ -480,7 +480,7 @@ footer { background: #000; padding: 30px 50px; border-top: 1px solid #222; margi
     <footer>
         <div class="footer-bottom">
             <!-- ★ 页脚品牌：由服务器接口动态填充 -->
-            <p><a href="store.html" id="footerBrand">DGoods.store</a></p>
+            <p><a href="index.html" id="footerBrand">DGoods.store</a></p>
             <div class="payment-methods">
                 <div class="payment-icon">PAYPAL</div>
             </div>
@@ -622,7 +622,7 @@ footer { background: #000; padding: 30px 50px; border-top: 1px solid #222; margi
            ================================================ */
         if ((query.id === undefined || String(query.id).trim() === '') &&
             (query.name === undefined || String(query.name).trim() === '')) {
-            window.location.replace('store.html');
+            window.location.replace('index.html');
             return;
         }
 
@@ -1472,7 +1472,7 @@ footer { background: #000; padding: 30px 50px; border-top: 1px solid #222; margi
                 if (hintEl) {
                     hintEl.innerHTML = t('paypalDownloadHint2', {
                         link1: '<a href="' + escapeHtml(url) + '" rel="noopener">' + t('paypalDownloadLink') + '</a>',
-                        link2: '<a href="store.html">' + t('paypalDownloadLink2') + '</a>'
+                        link2: '<a href="index.html">' + t('paypalDownloadLink2') + '</a>'
                     });
                 }
             }, 1500);
@@ -1488,7 +1488,7 @@ footer { background: #000; padding: 30px 50px; border-top: 1px solid #222; margi
                         '<div class="paypal-hint" id="dlHint">' +
                             t('paypalDownloadHint2', {
                                 link1: '<a href="' + escapeHtml(url) + '" rel="noopener">' + t('paypalDownloadLink') + '</a>',
-                                link2: '<a href="store.html">' + t('paypalDownloadLink2') + '</a>'
+                                link2: '<a href="index.html">' + t('paypalDownloadLink2') + '</a>'
                             }) +
                         '</div>' +
                     '</div>' +
