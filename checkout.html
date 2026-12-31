@@ -944,9 +944,9 @@ footer { background: #000; padding: 30px 50px; border-top: 1px solid #222; margi
             if (p === undefined || p === null || p === '') return t('priceTbd');
             var n = Number(p);
             if (!isNaN(n) && isFinite(n)) {
-                return '¥' + (Math.round(n * 100) / 100);
+                return '$' + (Math.round(n * 100) / 100);
             }
-            return '¥' + p;
+            return '$' + p;
         }
         function firstChar(s) {
             return String(s || '?').trim().charAt(0) || '?';
