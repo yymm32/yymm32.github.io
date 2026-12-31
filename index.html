@@ -1266,7 +1266,7 @@ footer { background: #000; padding: 30px 50px; border-top: 1px solid #222; }
             if (item.price !== undefined && item.price !== null && item.price !== '') {
                 var price = document.createElement('p');
                 price.className = 'card-price';
-                price.textContent = '¥' + item.price;
+                price.textContent = '$' + item.price;
                 content.appendChild(price);
             }
 
