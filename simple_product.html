@@ -1279,12 +1279,12 @@ footer { background: #000; padding: 30px 50px; border-top: 1px solid #222; margi
                 ? product.price
                 : params.price;
             productPrice.textContent = (priceVal !== '' && priceVal !== undefined && priceVal !== null)
-                ? ('¥' + priceVal) : t('priceAsk');
+                ? ('$' + priceVal) : t('priceAsk');
 
             var original = product.originalPrice || product.oldPrice || product.marketPrice || '';
             if (original !== '' && original !== undefined && original !== null) {
                 productOriginalPrice.style.display = '';
-                productOriginalPrice.textContent = '¥' + original;
+                productOriginalPrice.textContent = '$' + original;
             } else {
                 productOriginalPrice.style.display = 'none';
             }
@@ -1518,7 +1518,7 @@ footer { background: #000; padding: 30px 50px; border-top: 1px solid #222; margi
             try { renderProduct(cached, false); } catch (e) {}
         } else if (params.name) {
             productTitle.textContent = params.name;
-            if (params.price) productPrice.textContent = '¥' + params.price;
+            if (params.price) productPrice.textContent = '$' + params.price;
             setMainImage('', params.name);
         }
 
